@@ -54,7 +54,7 @@ test.skip('Profile navigation test', async ({ page }) => {
   });
 
 // Verify that the Dashboard element is visible and clickable 
-test.skip('Dashboard navigation test', async ({ page }) => {
+test('Dashboard navigation test', async ({ page }) => {
   await sidebar.dashboard();
   await expect(sidebar.dashboardLocator).toBeVisible();
    await expect(sidebar.dashboardLocator).toBeEnabled();
